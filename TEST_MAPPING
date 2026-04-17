@@ -1,0 +1,12 @@
+{
+    "presubmit": [
+        {
+          "name": "MctsMediaV2TestCases",
+          "options": [
+            {
+              "instrumentation-arg": "media-type-prefix:=audio/opus"
+            }
+          ]
+        }
+    ]
+}

@@ -241,7 +241,7 @@ int celt_decoder_init(CELTDecoder *st, opus_int32 sampling_rate, int channels)
 
 OPUS_CUSTOM_NOSTATIC int opus_custom_decoder_init(CELTDecoder *st, const CELTMode *mode, int channels)
 {
-   if (channels < 0 || channels > 2)
+   if (channels <= 0 || channels > 2)
       return OPUS_BAD_ARG;
 
    if (st==NULL)

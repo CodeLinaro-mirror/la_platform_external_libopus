@@ -194,7 +194,7 @@ CELTEncoder *opus_custom_encoder_create(const CELTMode *mode, int channels, int 
 static int opus_custom_encoder_init_arch(CELTEncoder *st, const CELTMode *mode,
                                          int channels, int arch)
 {
-   if (channels < 0 || channels > 2)
+   if (channels <= 0 || channels > 2)
       return OPUS_BAD_ARG;
 
    if (st==NULL || mode==NULL)

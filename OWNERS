@@ -1,4 +1,3 @@
-# owners for external/sonivox
+# owners for external/libopus
 include platform/frameworks/av:/media/janitors/codec_OWNERS
 flim@google.com
-essick@google.com
